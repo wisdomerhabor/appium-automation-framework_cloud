@@ -1,0 +1,1677 @@
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--801985215\testng-customsuite.xml
+
+2025-05-19 22:13:09 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2025-05-19 22:13:09 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-19 22:13:09 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-19 22:13:09 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - deviceName : WisdomPixelEmulator
+2025-05-19 22:13:09 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-19 22:13:17 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - ✅ Test Run has started 🎉
+2025-05-19 22:13:17 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Execution Context: hybrid
+2025-05-19 22:13:17 [main] ERROR org.testng.internal.Utils - [Error] org.testng.TestNGException: 
+Couldn&apos;t find a constructor in class utilities.DataProviderUtils
+	at org.testng.internal.objects.InstanceCreator.newInstance(InstanceCreator.java:59)
+	at org.testng.ITestObjectFactory.newInstance(ITestObjectFactory.java:10)
+	at org.testng.internal.objects.SimpleObjectDispenser.dispense(SimpleObjectDispenser.java:61)
+	at org.testng.internal.objects.GuiceBasedObjectDispenser.dispenseObject(GuiceBasedObjectDispenser.java:41)
+	at org.testng.internal.objects.GuiceBasedObjectDispenser.dispense(GuiceBasedObjectDispenser.java:31)
+	at org.testng.internal.Parameters.findDataProvider(Parameters.java:636)
+	at org.testng.internal.Parameters.findDataProvider(Parameters.java:516)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:769)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+	at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+	at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+2025-05-19 22:13:17 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - ✅ Test Run is completed 🎉
+2025-05-19 22:13:19 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@30135202: 212 ms
+2025-05-19 22:13:19 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@273842a6: 43 ms
+2025-05-19 22:13:19 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@5467eea4: 20 ms
+2025-05-19 22:13:19 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@2eb79cbe: 19 ms
+2025-05-19 22:13:19 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@30b2b76f: 22 ms
+2025-05-19 22:13:19 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@56da52a7: 0 ms
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse-1786452143\testng-customsuite.xml
+
+2025-05-19 22:15:40 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+2025-05-19 22:15:40 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-19 22:15:40 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-19 22:15:40 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - deviceName : WisdomPixelEmulator
+2025-05-19 22:15:41 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-19 22:15:49 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - ✅ Test Run has started 🎉
+2025-05-19 22:15:49 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Execution Context: hybrid
+2025-05-19 22:15:50 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-19 22:15:59 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-19 22:16:06 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-19 22:16:06 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Form submission successful
+2025-05-19 22:16:08 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-19 22:16:18 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-19 22:16:20 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-19 22:16:20 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Form submission successful
+2025-05-19 22:16:22 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-19 22:16:32 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-19 22:16:38 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-19 22:16:39 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Form submission successful
+2025-05-19 22:16:41 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - ✅ Test Run is completed 🎉
+2025-05-19 22:16:42 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@12a470dd: 276 ms
+2025-05-19 22:16:42 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@e784320: 3 ms
+2025-05-19 22:16:42 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@7235f92b: 30 ms
+2025-05-19 22:16:42 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@152c4495: 23 ms
+2025-05-19 22:16:42 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@60e3c26e: 35 ms
+2025-05-19 22:16:42 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@80b122b: 0 ms
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--1932072645\testng-customsuite.xml
+
+2025-05-19 22:21:38 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+2025-05-19 22:21:38 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-19 22:21:38 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-19 22:21:38 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - deviceName : WisdomPixelEmulator
+2025-05-19 22:21:38 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-19 22:21:47 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - ✅ Test Run has started 🎉
+2025-05-19 22:21:47 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Execution Context: hybrid
+2025-05-19 22:21:48 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-19 22:21:57 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-19 22:22:04 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-19 22:22:05 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Form submission successful
+2025-05-19 22:22:07 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-19 22:22:16 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-19 22:22:18 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-19 22:22:18 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Form submission successful
+2025-05-19 22:22:21 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-19 22:22:30 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-19 22:22:36 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-19 22:22:36 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Form submission successful
+2025-05-19 22:22:38 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - ✅ Test Run is completed 🎉
+2025-05-19 22:22:44 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@e784320: 4745 ms
+2025-05-19 22:22:44 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@4bdf: 4 ms
+2025-05-19 22:22:44 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@3472947a: 28 ms
+2025-05-19 22:22:45 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6af90849: 22 ms
+2025-05-19 22:22:45 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@65cf4d6d: 32 ms
+2025-05-19 22:22:45 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@1b410308: 0 ms
+2025-05-20 10:36:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 11 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 8 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--373793177\testng-customsuite.xml
+
+2025-05-20 10:36:32 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 0 ms.
+2025-05-20 10:36:32 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 10:36:32 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 10:36:32 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - deviceName : WisdomPixelEmulator
+2025-05-20 10:38:02 [main] ERROR org.testng.internal.Utils - [Error] org.testng.TestNGException: 
+Couldn&apos;t find a constructor in class utilities.DataProviderUtils
+	at org.testng.internal.objects.InstanceCreator.newInstance(InstanceCreator.java:59)
+	at org.testng.ITestObjectFactory.newInstance(ITestObjectFactory.java:10)
+	at org.testng.internal.objects.SimpleObjectDispenser.dispense(SimpleObjectDispenser.java:61)
+	at org.testng.internal.objects.GuiceBasedObjectDispenser.dispenseObject(GuiceBasedObjectDispenser.java:41)
+	at org.testng.internal.objects.GuiceBasedObjectDispenser.dispense(GuiceBasedObjectDispenser.java:31)
+	at org.testng.internal.Parameters.findDataProvider(Parameters.java:636)
+	at org.testng.internal.Parameters.findDataProvider(Parameters.java:516)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:769)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+	at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+	at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+2025-05-20 10:38:02 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@569bf9eb: 266 ms
+2025-05-20 10:38:02 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@fd0e5b6: 34 ms
+2025-05-20 10:38:02 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@165b8a71: 17 ms
+2025-05-20 10:38:03 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@52500920: 15 ms
+2025-05-20 10:38:03 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@452ba1db: 21 ms
+2025-05-20 10:38:03 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@2289aca5: 0 ms
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--1895725721\testng-customsuite.xml
+
+2025-05-20 10:42:38 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2025-05-20 10:42:39 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 10:42:39 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 10:42:39 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - deviceName : WisdomPixelEmulator
+2025-05-20 10:42:39 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 10:43:14 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run has started 🎉
+2025-05-20 10:43:14 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Execution Context: hybrid
+2025-05-20 10:43:14 [main] ERROR org.testng.internal.Utils - [Error] java.lang.IndexOutOfBoundsException: Index 3 out of bounds for length 3
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:100)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)
+	at java.base/java.util.Objects.checkIndex(Objects.java:385)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at utilities.DataProviderUtils.getJsonData(DataProviderUtils.java:45)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:54)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeDataProvider(MethodInvocationHelper.java:159)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:809)
+	at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+	at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+	at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+2025-05-20 10:43:14 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run is completed 🎉
+2025-05-20 10:43:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@4f82663e: 146 ms
+2025-05-20 10:43:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@776802b0: 34 ms
+2025-05-20 10:43:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@17740dae: 13 ms
+2025-05-20 10:43:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6fd5717c: 11 ms
+2025-05-20 10:43:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@26a4551a: 18 ms
+2025-05-20 10:43:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3fdecce: 0 ms
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse-1371885391\testng-customsuite.xml
+
+2025-05-20 10:43:48 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+2025-05-20 10:43:48 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 10:43:48 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 10:43:48 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - deviceName : WisdomPixelEmulator
+2025-05-20 10:43:48 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 10:43:54 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run has started 🎉
+2025-05-20 10:43:54 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Execution Context: hybrid
+2025-05-20 10:43:54 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 10:44:03 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 10:44:09 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 10:44:09 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 10:44:11 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 10:44:19 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-20 10:44:21 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 10:44:21 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 10:44:23 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 10:44:31 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 10:44:37 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 10:44:37 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 10:44:39 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run is completed 🎉
+2025-05-20 10:44:41 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@1f43cab7: 1389 ms
+2025-05-20 10:44:41 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7f353a0f: 9 ms
+2025-05-20 10:44:41 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@4c82b5df: 20 ms
+2025-05-20 10:44:41 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@29fe4840: 10 ms
+2025-05-20 10:44:41 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@566f1852: 13 ms
+2025-05-20 10:44:41 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6ea246af: 0 ms
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--595794937\testng-customsuite.xml
+
+2025-05-20 11:16:04 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2025-05-20 11:16:04 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:16:04 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:16:04 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - deviceName : WisdomPixelEmulator
+2025-05-20 11:16:04 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:16:27 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run has started 🎉
+2025-05-20 11:16:27 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Execution Context: hybrid
+2025-05-20 11:16:27 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:16:35 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:16:40 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:16:41 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:16:43 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:16:51 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-20 11:16:53 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:16:53 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:16:55 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:17:03 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:17:09 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:17:09 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:17:11 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run is completed 🎉
+2025-05-20 11:17:13 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@574059d5: 206 ms
+2025-05-20 11:17:13 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@72906e: 1 ms
+2025-05-20 11:17:13 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@3635099: 16 ms
+2025-05-20 11:17:13 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@1f87607c: 11 ms
+2025-05-20 11:17:13 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@ec7b5de: 15 ms
+2025-05-20 11:17:13 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4c19d42e: 0 ms
+2025-05-20 11:26:12 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\runAllTestCases.xml
+
+2025-05-20 11:26:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:26:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:26:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 11:26:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:26:18 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 11:26:18 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: hybrid
+2025-05-20 11:26:18 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 11:26:25 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:26:31 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:26:31 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 11:26:31 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 11:26:39 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:26:44 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:26:44 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 11:26:46 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 11:26:54 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:26:59 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:26:59 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 11:27:01 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 11:27:02 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 11:27:03 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'cart' icon
+2025-05-20 11:27:04 [main] INFO  pageObjects.CartPage - 🟢 Total sum calculated is :=280.97
+2025-05-20 11:27:04 [main] INFO  pageObjects.CartPage - 🟢 Total amount displayed is :=280.97
+2025-05-20 11:27:04 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ TEST PASSED : User was able to verify the total amount
+2025-05-20 11:27:12 [main] INFO  pageObjects.CartPage - 🟢 Long clicked on 'Terms'
+2025-05-20 11:27:12 [main] INFO  pageObjects.CartPage - 🟢 Closed terms alert
+2025-05-20 11:27:13 [main] INFO  pageObjects.CartPage - 🟢 Clicked on 'Send Email' checkbox
+2025-05-20 11:27:14 [main] INFO  pageObjects.CartPage - 🟢 Proceeded to complete the purchase
+2025-05-20 11:27:47 [main] ERROR testCases.TC001_Add_Items_To_Cart - ❌ TEST FAILED : User was not able to checkout successfully
+2025-05-20 11:27:47 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 11:27:48 [main] INFO  testCases.TC002_Add_Items_To_Cart_DDT - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:27:48 [main] INFO  testCases.TC002_Add_Items_To_Cart_DDT - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:27:48 [main] INFO  testCases.TC002_Add_Items_To_Cart_DDT - deviceName : WisdomPixelEmulator
+2025-05-20 11:27:48 [main] INFO  testCases.TC002_Add_Items_To_Cart_DDT - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:27:54 [main] INFO  testCases.TC002_Add_Items_To_Cart_DDT - ✅ Test Run has started 🎉
+2025-05-20 11:27:54 [main] INFO  testCases.TC002_Add_Items_To_Cart_DDT - 🟢 Execution Context: hybrid
+2025-05-20 11:28:01 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:28:07 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:28:07 [main] INFO  testCases.TC002_Add_Items_To_Cart_DDT - 🟢 Form submission successful
+2025-05-20 11:28:09 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 11:28:09 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 11:28:11 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'cart' icon
+2025-05-20 11:28:12 [main] INFO  pageObjects.CartPage - 🟢 Total sum calculated is :=280.97
+2025-05-20 11:28:12 [main] INFO  pageObjects.CartPage - 🟢 Total amount displayed is :=280.97
+2025-05-20 11:28:12 [main] INFO  testCases.TC002_Add_Items_To_Cart_DDT - ✅ TEST PASSED : User was able to verify the total amount
+2025-05-20 11:28:20 [main] INFO  pageObjects.CartPage - 🟢 Long clicked on 'Terms'
+2025-05-20 11:28:21 [main] INFO  pageObjects.CartPage - 🟢 Closed terms alert
+2025-05-20 11:28:21 [main] INFO  pageObjects.CartPage - 🟢 Clicked on 'Send Email' checkbox
+2025-05-20 11:28:22 [main] INFO  pageObjects.CartPage - 🟢 Proceeded to complete the purchase
+2025-05-20 11:28:24 [main] INFO  testCases.TC002_Add_Items_To_Cart_DDT - ✅ TEST PASSED : User was able to checkout successfully
+2025-05-20 11:28:24 [main] INFO  testCases.TC002_Add_Items_To_Cart_DDT - ✅ Test Run is completed 🎉
+2025-05-20 11:28:25 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:28:25 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:28:25 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - deviceName : WisdomPixelEmulator
+2025-05-20 11:28:25 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:28:31 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - ✅ Test Run has started 🎉
+2025-05-20 11:28:31 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - 🟢 Execution Context: hybrid
+2025-05-20 11:28:31 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - 🚧 Restarting app before test
+2025-05-20 11:28:39 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:28:44 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:28:44 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - 🟢 Form submission successful
+2025-05-20 11:28:47 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - 🚧 Restarting app before test
+2025-05-20 11:28:54 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-20 11:28:56 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:28:56 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - 🟢 Form submission successful
+2025-05-20 11:28:58 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - 🚧 Restarting app before test
+2025-05-20 11:29:06 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:29:11 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:29:11 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - 🟢 Form submission successful
+2025-05-20 11:29:13 [main] INFO  testCases.TC003_Add_Items_To_Cart_DDT_mutilple_iteration - ✅ Test Run is completed 🎉
+2025-05-20 11:29:14 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:29:14 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:29:14 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - deviceName : WisdomPixelEmulator
+2025-05-20 11:29:14 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:29:20 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - ✅ Test Run has started 🎉
+2025-05-20 11:29:20 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Execution Context: hybrid
+2025-05-20 11:29:20 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:29:28 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:29:34 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:29:34 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Form submission successful
+2025-05-20 11:29:36 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:29:44 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-20 11:29:46 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:29:46 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Form submission successful
+2025-05-20 11:29:48 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:29:57 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:30:02 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:30:02 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - 🟢 Form submission successful
+2025-05-20 11:30:04 [main] INFO  testCases.TC004_Add_Items_To_Cart_DDT_external_class - ✅ Test Run is completed 🎉
+2025-05-20 11:30:05 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:30:05 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:30:05 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - deviceName : WisdomPixelEmulator
+2025-05-20 11:30:05 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:30:11 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run has started 🎉
+2025-05-20 11:30:11 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Execution Context: hybrid
+2025-05-20 11:30:11 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:30:19 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:30:24 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:30:24 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:30:27 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:30:35 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-20 11:30:36 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:30:36 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:30:39 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:30:47 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:30:53 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:30:53 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:30:55 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run is completed 🎉
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse-1400783645\testng-customsuite.xml
+
+2025-05-20 11:40:51 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2025-05-20 11:40:51 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:40:51 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:40:51 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - deviceName : WisdomPixelEmulator
+2025-05-20 11:40:51 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 4 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--1600257776\testng-customsuite.xml
+
+2025-05-20 11:41:02 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 1 ms.
+2025-05-20 11:41:02 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:41:02 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:41:02 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 11:41:02 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:41:09 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 11:41:09 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 11:41:09 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 11:41:09 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\test-output\Andriod Automation Test Suite\testng-failed.xml
+
+2025-05-20 11:41:09 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:41:09 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:41:09 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 11:41:10 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:41:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 11:41:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 11:41:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 11:41:16 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 11:41:16 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 11:41:16 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 11:41:19 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 11:41:20 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@2e1ddc90: 170 ms
+2025-05-20 11:41:20 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@427ae189: 43 ms
+2025-05-20 11:41:20 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@58d6b7b9: 17 ms
+2025-05-20 11:41:20 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@5c83ae01: 14 ms
+2025-05-20 11:41:20 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@7d904ff1: 26 ms
+2025-05-20 11:41:20 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4f94e148: 0 ms
+2025-05-20 11:41:47 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\test-output\Andriod Automation Test Suite\testng-failed.xml
+
+2025-05-20 11:41:47 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:41:47 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:41:47 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 11:41:47 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:41:53 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 11:41:53 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 11:41:53 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 11:42:02 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:42:02 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 11:42:14 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\test-output\Andriod Automation Test Suite\testng-failed.xml
+
+2025-05-20 11:42:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:42:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:42:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 11:42:15 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:42:21 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 11:42:21 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 11:42:21 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 11:42:29 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:42:34 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:42:34 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 11:42:36 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 11:42:37 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 11:42:38 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'cart' icon
+2025-05-20 11:42:38 [main] INFO  pageObjects.CartPage - 🟢 Total sum calculated is :=280.97
+2025-05-20 11:42:38 [main] INFO  pageObjects.CartPage - 🟢 Total amount displayed is :=280.97
+2025-05-20 11:42:38 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ TEST PASSED : User was able to verify the total amount
+2025-05-20 11:42:47 [main] INFO  pageObjects.CartPage - 🟢 Long clicked on 'Terms'
+2025-05-20 11:42:47 [main] INFO  pageObjects.CartPage - 🟢 Closed terms alert
+2025-05-20 11:42:48 [main] INFO  pageObjects.CartPage - 🟢 Clicked on 'Send Email' checkbox
+2025-05-20 11:42:48 [main] INFO  pageObjects.CartPage - 🟢 Proceeded to complete the purchase
+2025-05-20 11:42:50 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ TEST PASSED : User was able to checkout successfully
+2025-05-20 11:42:50 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--214283324\testng-customsuite.xml
+
+2025-05-20 11:44:10 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2025-05-20 11:44:10 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:44:10 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:44:10 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - deviceName : WisdomPixelEmulator
+2025-05-20 11:44:10 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:44:16 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run has started 🎉
+2025-05-20 11:44:16 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Execution Context: android
+2025-05-20 11:44:17 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:44:24 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:44:30 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:44:30 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:44:32 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:44:40 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-20 11:44:42 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:44:42 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:44:44 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:44:52 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:44:57 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:44:57 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:44:59 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run is completed 🎉
+2025-05-20 11:45:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@574059d5: 311 ms
+2025-05-20 11:45:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@72906e: 2 ms
+2025-05-20 11:45:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@3635099: 33 ms
+2025-05-20 11:45:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@1f87607c: 33 ms
+2025-05-20 11:45:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@ec7b5de: 36 ms
+2025-05-20 11:45:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4c19d42e: 0 ms
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 11 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse-1553866090\testng-customsuite.xml
+
+2025-05-20 11:47:11 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2025-05-20 11:47:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@702ed190: 4041 ms
+2025-05-20 11:47:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@c1fca1e: 57 ms
+2025-05-20 11:47:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@7544a1e4: 30 ms
+2025-05-20 11:47:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@41382722: 18 ms
+2025-05-20 11:47:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@6ce1f601: 14 ms
+2025-05-20 11:47:15 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@38875e7d: 0 ms
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--1374226281\testng-customsuite.xml
+
+2025-05-20 11:47:33 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 1 ms.
+2025-05-20 11:47:33 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 11:47:33 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 11:47:33 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - deviceName : WisdomPixelEmulator
+2025-05-20 11:48:05 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 11:48:14 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run has started 🎉
+2025-05-20 11:48:14 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Execution Context: android
+2025-05-20 11:48:14 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:48:23 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:48:28 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:48:29 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:48:31 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:48:39 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-20 11:48:41 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:48:41 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:48:43 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 11:48:51 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 11:48:57 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 11:48:57 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 11:48:59 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run is completed 🎉
+2025-05-20 11:49:00 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@14447be: 160 ms
+2025-05-20 11:49:00 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@5099c59b: 1 ms
+2025-05-20 11:49:00 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@3e39baf0: 16 ms
+2025-05-20 11:49:00 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@307e4c44: 13 ms
+2025-05-20 11:49:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@5482bcac: 19 ms
+2025-05-20 11:49:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@10244722: 0 ms
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse-1997135694\testng-customsuite.xml
+
+2025-05-20 12:01:21 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 1 ms.
+2025-05-20 12:01:21 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 12:01:21 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 12:01:21 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - deviceName : WisdomPixelEmulator
+2025-05-20 12:02:04 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 12:02:14 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run has started 🎉
+2025-05-20 12:02:14 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Execution Context: android
+2025-05-20 12:02:15 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 12:02:24 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 12:02:29 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 12:02:30 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 12:02:32 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 12:02:40 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-20 12:02:42 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 12:02:42 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 12:02:44 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 12:02:53 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 12:02:57 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 12:02:57 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 12:03:00 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run is completed 🎉
+2025-05-20 12:03:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@1c93b51e: 167 ms
+2025-05-20 12:03:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@467b0f6e: 1 ms
+2025-05-20 12:03:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@33e434c8: 14 ms
+2025-05-20 12:03:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@553da911: 14 ms
+2025-05-20 12:03:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4978777f: 19 ms
+2025-05-20 12:03:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@7bc6935c: 0 ms
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--1488981621\testng-customsuite.xml
+
+2025-05-20 12:09:55 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2025-05-20 12:09:55 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 12:09:55 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 12:09:55 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - deviceName : WisdomPixelEmulator
+2025-05-20 12:10:33 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 12:10:42 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run has started 🎉
+2025-05-20 12:10:42 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Execution Context: android
+2025-05-20 12:10:42 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 12:10:51 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 12:10:56 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 12:10:56 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 12:10:59 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 12:11:07 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Argentina
+2025-05-20 12:11:09 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 12:11:09 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 12:11:11 [main] INFO  utilities.AndroidUtils - 🚧 Restarting app before test
+2025-05-20 12:11:19 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 12:11:25 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 12:11:25 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - 🟢 Form submission successful
+2025-05-20 12:11:27 [main] INFO  testCases.TC005_Add_Items_To_Cart_DDT_JSON - ✅ Test Run is completed 🎉
+2025-05-20 12:11:28 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@1c93b51e: 150 ms
+2025-05-20 12:11:28 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@467b0f6e: 0 ms
+2025-05-20 12:11:28 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@33e434c8: 13 ms
+2025-05-20 12:11:28 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@553da911: 11 ms
+2025-05-20 12:11:28 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4978777f: 16 ms
+2025-05-20 12:11:28 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@7bc6935c: 1 ms
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--496742688\testng-customsuite.xml
+
+2025-05-20 12:42:31 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2025-05-20 12:42:31 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 12:42:31 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 12:42:31 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 12:43:06 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 12:43:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 12:43:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 12:43:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 12:43:21 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 12:43:27 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 12:43:27 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 12:43:27 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 12:43:36 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 12:43:41 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 12:43:41 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 12:43:44 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 12:43:52 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 12:43:57 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 12:43:57 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 12:43:59 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 12:44:00 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 12:44:02 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'cart' icon
+2025-05-20 12:44:02 [main] INFO  pageObjects.CartPage - 🟢 Total sum calculated is :=280.97
+2025-05-20 12:44:02 [main] INFO  pageObjects.CartPage - 🟢 Total amount displayed is :=280.97
+2025-05-20 12:44:02 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ TEST PASSED : User was able to verify the total amount
+2025-05-20 12:44:11 [main] INFO  pageObjects.CartPage - 🟢 Long clicked on 'Terms'
+2025-05-20 12:44:11 [main] INFO  pageObjects.CartPage - 🟢 Closed terms alert
+2025-05-20 12:44:11 [main] INFO  pageObjects.CartPage - 🟢 Clicked on 'Send Email' checkbox
+2025-05-20 12:44:12 [main] INFO  pageObjects.CartPage - 🟢 Proceeded to complete the purchase
+2025-05-20 12:44:15 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ TEST PASSED : User was able to checkout successfully
+2025-05-20 12:44:15 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 12:44:16 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@1d02af26: 153 ms
+2025-05-20 12:44:16 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@52227eb2: 1 ms
+2025-05-20 12:44:16 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@388623ad: 11 ms
+2025-05-20 12:44:16 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@72a2312e: 10 ms
+2025-05-20 12:44:16 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2d0b05: 14 ms
+2025-05-20 12:44:16 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4b432e53: 0 ms
+2025-05-20 13:41:34 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testng.xml
+
+2025-05-20 13:41:35 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 13:41:35 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 13:41:35 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 13:42:15 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 13:42:24 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 13:42:24 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 13:42:24 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 13:42:31 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 13:42:37 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 13:42:37 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 13:42:37 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 13:42:45 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 13:42:51 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 13:42:52 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 13:42:54 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 13:43:03 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 13:43:08 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 13:43:08 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 13:43:10 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 13:43:10 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 13:43:10 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'cart' icon
+2025-05-20 13:43:12 [main] INFO  pageObjects.CartPage - 🟢 Total sum calculated is :=280.97
+2025-05-20 13:43:12 [main] INFO  pageObjects.CartPage - 🟢 Total amount displayed is :=280.97
+2025-05-20 13:43:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ TEST PASSED : User was able to verify the total amount
+2025-05-20 13:43:20 [main] INFO  pageObjects.CartPage - 🟢 Long clicked on 'Terms'
+2025-05-20 13:43:20 [main] INFO  pageObjects.CartPage - 🟢 Closed terms alert
+2025-05-20 13:43:21 [main] INFO  pageObjects.CartPage - 🟢 Clicked on 'Send Email' checkbox
+2025-05-20 13:43:22 [main] INFO  pageObjects.CartPage - 🟢 Proceeded to complete the purchase
+2025-05-20 13:43:54 [main] ERROR testCases.TC001_Add_Items_To_Cart - ❌ TEST FAILED : User was not able to checkout successfully
+2025-05-20 13:43:54 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 13:48:12 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testng.xml
+
+2025-05-20 13:48:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 13:48:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 13:48:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 13:48:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 13:48:19 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 13:48:19 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 13:48:19 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 13:48:26 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 13:48:31 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 13:48:31 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 13:48:31 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 13:48:39 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 13:48:45 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 13:48:45 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 13:48:47 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 13:48:55 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 13:49:00 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 13:49:00 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 13:49:02 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 13:49:03 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 13:49:03 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'cart' icon
+2025-05-20 13:49:04 [main] INFO  pageObjects.CartPage - 🟢 Total sum calculated is :=280.97
+2025-05-20 13:49:04 [main] INFO  pageObjects.CartPage - 🟢 Total amount displayed is :=280.97
+2025-05-20 13:49:04 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ TEST PASSED : User was able to verify the total amount
+2025-05-20 13:49:13 [main] INFO  pageObjects.CartPage - 🟢 Long clicked on 'Terms'
+2025-05-20 13:49:13 [main] INFO  pageObjects.CartPage - 🟢 Closed terms alert
+2025-05-20 13:49:14 [main] INFO  pageObjects.CartPage - 🟢 Clicked on 'Send Email' checkbox
+2025-05-20 13:49:14 [main] INFO  pageObjects.CartPage - 🟢 Proceeded to complete the purchase
+2025-05-20 13:49:47 [main] ERROR testCases.TC001_Add_Items_To_Cart - ❌ TEST FAILED : User was not able to checkout successfully
+2025-05-20 13:49:47 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 7 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse-2068900298\testng-customsuite.xml
+
+2025-05-20 14:49:54 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2025-05-20 14:49:54 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 14:49:54 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 14:49:54 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 14:49:54 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 14:50:01 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 14:50:01 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 14:50:01 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 14:50:08 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 14:50:13 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 14:50:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 14:50:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 14:50:22 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 14:50:27 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 14:50:27 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 14:50:29 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 14:50:38 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 14:50:43 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 14:50:43 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 14:50:46 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 14:50:46 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'Add to cart'
+2025-05-20 14:50:48 [main] INFO  pageObjects.ProductsPage - 🟢 Clicked on 'cart' icon
+2025-05-20 14:50:48 [main] INFO  pageObjects.CartPage - 🟢 Total sum calculated is :=280.97
+2025-05-20 14:50:48 [main] INFO  pageObjects.CartPage - 🟢 Total amount displayed is :=280.97
+2025-05-20 14:50:48 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ TEST PASSED : User was able to verify the total amount
+2025-05-20 14:50:56 [main] INFO  pageObjects.CartPage - 🟢 Long clicked on 'Terms'
+2025-05-20 14:50:57 [main] INFO  pageObjects.CartPage - 🟢 Closed terms alert
+2025-05-20 14:50:58 [main] INFO  pageObjects.CartPage - 🟢 Clicked on 'Send Email' checkbox
+2025-05-20 14:50:58 [main] INFO  pageObjects.CartPage - 🟢 Proceeded to complete the purchase
+2025-05-20 14:51:00 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ TEST PASSED : User was able to checkout successfully
+2025-05-20 14:51:00 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 14:51:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@45658133: 188 ms
+2025-05-20 14:51:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@6413d7e7: 2 ms
+2025-05-20 14:51:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@7efa3f63: 17 ms
+2025-05-20 14:51:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@1163a27: 16 ms
+2025-05-20 14:51:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@72976b4: 19 ms
+2025-05-20 14:51:01 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@726934e2: 0 ms
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--1609963060\testng-customsuite.xml
+
+2025-05-20 14:53:50 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 11 ms.
+2025-05-20 14:53:50 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 14:53:50 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 14:53:50 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 14:53:50 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 14:53:56 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 14:53:56 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 14:53:56 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 14:54:03 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 14:54:09 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 14:54:09 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 14:54:09 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 14:54:10 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@5e922647: 148 ms
+2025-05-20 14:54:10 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@a22c4d8: 2 ms
+2025-05-20 14:54:10 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@5f2de715: 12 ms
+2025-05-20 14:54:10 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@5edc70ed: 13 ms
+2025-05-20 14:54:10 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3cad68df: 22 ms
+2025-05-20 14:54:10 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@14998e21: 0 ms
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse-401751021\testng-customsuite.xml
+
+2025-05-20 14:54:14 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+2025-05-20 14:54:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 14:54:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 14:54:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 14:54:15 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 14:54:21 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 14:54:21 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 14:54:21 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 14:54:28 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 14:54:33 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 14:54:33 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 14:54:33 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 14:54:34 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@459b6c53: 154 ms
+2025-05-20 14:54:34 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@38c9e0d6: 38 ms
+2025-05-20 14:54:34 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@1c9fbb61: 13 ms
+2025-05-20 14:54:34 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7343922c: 12 ms
+2025-05-20 14:54:34 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e17a321: 20 ms
+2025-05-20 14:54:34 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@521bb1a4: 0 ms
+2025-05-20 14:55:28 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testng.xml
+
+2025-05-20 14:55:29 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 14:55:29 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 14:55:29 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 14:55:29 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 14:55:35 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 14:55:35 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 14:55:35 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 14:55:41 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 14:55:47 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 14:55:47 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 14:55:47 [main] INFO  utilities.AppiumUtils - Failed to save screenshot: Cannot invoke "io.appium.java_client.AppiumDriver.getScreenshotAs(org.openqa.selenium.OutputType)" because "driver" is null
+2025-05-20 14:55:47 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 15:03:16 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testng.xml
+
+2025-05-20 15:03:16 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 15:03:16 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 15:03:16 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 15:03:16 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 15:03:23 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 15:03:23 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 15:03:23 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 15:03:29 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 15:03:35 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 15:03:35 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 15:03:36 [main] INFO  utilities.AppiumUtils - 📁 Screenshot saved: C:\eclipse-workspace\appium-automation-framework\screenshots\form_submission_with_invalid_name_2025.05.20_15.03.35.png
+2025-05-20 15:03:36 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Wisdom.Erhabho\AppData\Local\Temp\testng-eclipse--33920254\testng-customsuite.xml
+
+2025-05-20 15:05:15 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2025-05-20 15:05:15 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 15:05:15 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 15:05:15 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 15:05:16 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 15:05:22 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 15:05:22 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 15:05:22 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 15:05:28 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 15:05:34 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 15:05:34 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 15:05:34 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 15:05:35 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@490c7a83: 153 ms
+2025-05-20 15:05:35 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@310aee0b: 34 ms
+2025-05-20 15:05:35 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@15d42ccb: 11 ms
+2025-05-20 15:05:35 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6f2e1024: 12 ms
+2025-05-20 15:05:35 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@35f3a22c: 19 ms
+2025-05-20 15:05:35 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@1a0c5e9: 0 ms
+2025-05-20 15:05:56 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testng.xml
+
+2025-05-20 15:05:56 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 15:05:56 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 15:05:56 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 15:05:56 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 15:06:02 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 15:06:02 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 15:06:02 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 15:06:09 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 15:06:14 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 15:06:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 15:06:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 15:10:27 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testng.xml
+
+2025-05-20 15:10:27 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 15:10:27 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 15:10:27 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 15:10:27 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 15:10:34 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 15:10:34 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 15:10:34 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 15:10:40 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 15:10:46 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 15:10:46 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 15:10:47 [main] INFO  utilities.AppiumUtils - 📁 Screenshot saved: C:\eclipse-workspace\appium-automation-framework\screenshots\form_submission_with_invalid_name_2025.05.20_15.10.46.png
+2025-05-20 15:10:47 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 15:12:48 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testng.xml
+
+2025-05-20 15:12:48 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 15:12:48 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 15:12:48 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 15:12:48 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 15:12:55 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 15:12:55 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 15:12:55 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 15:13:01 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 15:13:07 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 15:13:07 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 15:13:08 [main] INFO  utilities.AppiumUtils - 📁 Screenshot saved: C:\eclipse-workspace\appium-automation-framework\screenshots\form_submission_with_invalid_name_2025.05.20_15.13.07.png
+2025-05-20 15:13:08 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 15:14:13 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testng.xml
+
+2025-05-20 15:14:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 15:14:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 15:14:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 15:14:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 15:14:20 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 15:14:20 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 15:14:20 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 15:14:26 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 15:14:32 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 15:14:32 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 15:14:33 [main] INFO  utilities.AppiumUtils - 📁 Screenshot saved: C:\eclipse-workspace\appium-automation-framework\screenshots\form_submission_with_invalid_name_2025.05.20_15.14.32.png
+2025-05-20 15:14:33 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 15:17:53 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testng.xml
+
+2025-05-20 15:17:53 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 15:17:53 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 15:17:53 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 15:17:53 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 15:18:00 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 15:18:00 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 15:18:00 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 15:18:07 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 15:18:12 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 15:18:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 15:18:13 [main] INFO  utilities.AppiumUtils - 📁 Screenshot saved: C:\eclipse-workspace\appium-automation-framework\screenshots\form_submission_with_invalid_name_2025.05.20_15.18.13.png
+2025-05-20 15:18:13 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-20 16:58:10 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-20 16:58:10 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-20 16:58:10 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-20 16:58:10 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-20 16:58:17 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-20 16:58:17 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-20 16:58:17 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-20 16:58:24 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-20 16:58:30 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-20 16:58:30 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-20 16:58:31 [main] INFO  utilities.AppiumUtils - 📁 Screenshot saved: C:\eclipse-workspace\appium-automation-framework\screenshots\form_submission_with_invalid_name_2025.05.20_16.58.30.png
+2025-05-20 16:58:31 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 07:33:32 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testSuites\testng.xml
+
+2025-05-21 07:33:33 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 07:33:33 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 07:33:33 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 07:33:33 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-21 07:33:41 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 07:33:41 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 07:33:41 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 07:33:48 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 07:33:54 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 07:33:54 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 07:33:55 [main] INFO  utilities.AppiumUtils - 📁 Screenshot saved: C:\eclipse-workspace\appium-automation-framework\screenshots\form_submission_with_invalid_name_2025.05.21_07.33.54.png
+2025-05-21 07:33:55 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 07:57:11 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 07:57:11 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 07:57:11 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 07:57:11 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-21 07:57:19 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 07:57:19 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 07:57:19 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 07:57:26 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 07:57:32 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 07:57:32 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 07:57:33 [main] INFO  utilities.AppiumUtils - 📁 Screenshot saved: C:\eclipse-workspace\appium-automation-framework\screenshots\form_submission_with_invalid_name_2025.05.21_07.57.32.png
+2025-05-21 07:57:33 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 07:58:44 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 07:58:44 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 07:58:44 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 08:00:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 08:00:14 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 08:05:30 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testSuites\testng.xml
+
+2025-05-21 08:05:30 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 08:05:30 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 08:05:30 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 08:05:30 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-21 08:05:37 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 08:05:37 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 08:05:37 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 08:05:44 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 08:05:50 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 08:05:51 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 08:05:51 [main] INFO  utilities.AppiumUtils - 📁 Screenshot saved: C:\eclipse-workspace\appium-automation-framework\screenshots\form_submission_with_invalid_name_2025.05.21_08.05.51.png
+2025-05-21 08:05:51 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 09:37:48 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 09:37:48 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 09:37:48 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 09:38:36 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-21 09:38:45 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 09:38:45 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 09:38:45 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 09:38:52 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 09:38:57 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 09:38:57 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 09:38:58 [main] INFO  utilities.AppiumUtils - 📁 Screenshot saved: C:\eclipse-workspace\appium-automation-framework\screenshots\form_submission_with_invalid_name_2025.05.21_09.38.57.png
+2025-05-21 09:38:58 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 09:41:25 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 09:41:25 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 09:41:25 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 09:42:03 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-21 09:42:11 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 09:42:11 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 09:42:11 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 09:42:17 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 09:42:23 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 09:42:23 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 09:42:23 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 09:54:22 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 09:54:22 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 09:54:22 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 09:55:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-21 09:55:20 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 09:55:20 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 09:55:20 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 09:55:27 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 09:55:32 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 09:55:32 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 09:55:32 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 09:59:43 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 09:59:43 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 09:59:43 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 10:00:31 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-21 10:00:40 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 10:00:40 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 10:00:40 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 10:00:46 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 10:00:52 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 10:00:52 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 10:00:52 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 12:29:42 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testSuites\testng.xml
+
+2025-05-21 12:29:42 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 12:29:42 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 12:29:42 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 12:30:42 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-21 12:30:56 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 12:30:56 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 12:30:56 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 12:31:05 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 12:31:11 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 12:31:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 12:31:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 12:37:24 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipse-workspace\appium-automation-framework\testSuites\testng.xml
+
+2025-05-21 12:37:24 [main] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 12:37:24 [main] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 12:37:24 [main] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 12:38:12 [main] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework\apps\General-Store.apk
+2025-05-21 12:38:24 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 12:38:24 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 12:38:24 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 12:38:32 [main] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 12:38:39 [main] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 12:38:39 [main] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 12:38:39 [main] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 16:10:26 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework_cloud\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 16:10:26 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework_cloud\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 16:10:26 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 16:10:26 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework_cloud\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 16:10:26 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 16:10:26 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 16:10:26 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 16:10:26 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 16:10:26 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 16:10:26 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework_cloud\apps\General-Store.apk
+2025-05-21 16:10:26 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework_cloud\apps\General-Store.apk
+2025-05-21 16:10:26 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework_cloud\apps\General-Store.apk
+2025-05-21 16:10:28 [preTestMethod@2] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 16:10:28 [preTestMethod@0] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 16:10:28 [preTestMethod@1] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 16:10:28 [teardown@2] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 16:10:28 [teardown@0] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 16:10:28 [teardown@1] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 16:11:41 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework_cloud\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 16:11:41 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework_cloud\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 16:11:41 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 16:11:41 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 16:11:41 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 16:11:41 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 16:11:41 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework_cloud\apps\General-Store.apk
+2025-05-21 16:11:41 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework_cloud\apps\General-Store.apk
+2025-05-21 16:11:41 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework_cloud\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 16:11:41 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 16:11:41 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 16:11:41 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework_cloud\apps\General-Store.apk
+2025-05-21 16:11:43 [preTestMethod@1] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 16:11:43 [preTestMethod@0] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 16:11:43 [preTestMethod@2] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 16:11:43 [teardown@1] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 16:11:43 [teardown@0] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 16:11:43 [teardown@2] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 16:16:58 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework_cloud\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 16:16:58 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 16:16:58 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework_cloud\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 16:16:58 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 16:16:58 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 16:16:58 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 16:16:58 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework_cloud\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 16:16:58 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 16:16:58 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 16:18:06 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework_cloud\apps\General-Store.apk
+2025-05-21 16:18:06 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework_cloud\apps\General-Store.apk
+2025-05-21 16:18:06 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework_cloud\apps\General-Store.apk
+2025-05-21 16:18:25 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 16:18:25 [setup@1] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 16:18:25 [preTestMethod@1] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 16:18:25 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 16:18:25 [setup@2] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 16:18:25 [preTestMethod@2] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 16:18:27 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 16:18:27 [setup@0] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 16:18:28 [preTestMethod@0] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 16:18:31 [form_submission_with_invalid_name@1] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 16:18:31 [form_submission_with_invalid_name@2] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 16:18:35 [form_submission_with_invalid_name@0] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 16:18:37 [form_submission_with_invalid_name@2] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 16:18:37 [form_submission_with_invalid_name@2] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 16:18:38 [form_submission_with_invalid_name@1] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 16:18:38 [form_submission_with_invalid_name@1] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 16:18:39 [teardown@2] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 16:18:40 [teardown@1] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 16:18:44 [form_submission_with_invalid_name@0] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 16:18:44 [form_submission_with_invalid_name@0] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 16:18:45 [teardown@0] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉
+2025-05-21 16:23:01 [setup@null] INFO  testCases.TC001_Add_Items_To_Cart - chromeDriverPath : C:\eclipse-workspace\appium-automation-framework_cloud\drivers\chromedriver_win64-133_0_6943_127.exe
+2025-05-21 16:23:01 [setup@null] INFO  testCases.TC001_Add_Items_To_Cart - mainJSpath : C:\Users\Wisdom.Erhabho\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+2025-05-21 16:23:01 [setup@null] INFO  testCases.TC001_Add_Items_To_Cart - deviceName : WisdomPixelEmulator
+2025-05-21 16:23:01 [setup@null] INFO  testCases.TC001_Add_Items_To_Cart - appApkPath : C:\eclipse-workspace\appium-automation-framework_cloud\apps\General-Store.apk
+2025-05-21 16:23:13 [setup@null] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run has started 🎉
+2025-05-21 16:23:13 [setup@null] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Execution Context: android
+2025-05-21 16:23:13 [preTestMethod@null] INFO  testCases.TC001_Add_Items_To_Cart - 🚧 Restarting app before test
+2025-05-21 16:23:20 [form_submission_with_invalid_name@null] INFO  utilities.AndroidUtils - 🟢 Scrolling to element with text: Australia
+2025-05-21 16:23:25 [form_submission_with_invalid_name@null] INFO  pageObjects.FormPage - 🟢 Successfully submitted the form... Navigating to next page...
+2025-05-21 16:23:25 [form_submission_with_invalid_name@null] INFO  testCases.TC001_Add_Items_To_Cart - 🟢 Form submission successful
+2025-05-21 16:23:26 [teardown@null] INFO  testCases.TC001_Add_Items_To_Cart - ✅ Test Run is completed 🎉

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Failed suite [Andriod Automation Test Suite]]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="End to End Automation Framework(failed)(failed)">
+    <classes>
+      <class name="testCases.TC001_Add_Items_To_Cart">
+        <methods>
+          <include name="preTestMethod"/>
+          <include name="successfully_Add_Items_To_Cart"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- testCases.TC001_Add_Items_To_Cart -->
+    </classes>
+  </test> <!-- End to End Automation Framework(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [Andriod Automation Test Suite]] -->

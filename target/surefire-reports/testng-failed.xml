@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="tests" name="Failed suite [Andriod Automation Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="utilities.ExtentReportListener"/>
+  </listeners>
+  <test thread-count="3" name="End to End Automation Framework-1(failed)" verbose="0">
+    <parameter name="platform" value="1"/>
+    <classes>
+      <class name="testCases.TC001_Add_Items_To_Cart">
+        <methods>
+          <include name="preTestMethod"/>
+          <include name="form_submission_with_invalid_name"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- testCases.TC001_Add_Items_To_Cart -->
+    </classes>
+  </test> <!-- End to End Automation Framework-1(failed) -->
+  <test thread-count="3" name="End to End Automation Framework-0(failed)" verbose="0">
+    <parameter name="platform" value="0"/>
+    <classes>
+      <class name="testCases.TC001_Add_Items_To_Cart">
+        <methods>
+          <include name="preTestMethod"/>
+          <include name="form_submission_with_invalid_name"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- testCases.TC001_Add_Items_To_Cart -->
+    </classes>
+  </test> <!-- End to End Automation Framework-0(failed) -->
+  <test thread-count="3" name="End to End Automation Framework-2(failed)" verbose="0">
+    <parameter name="platform" value="2"/>
+    <classes>
+      <class name="testCases.TC001_Add_Items_To_Cart">
+        <methods>
+          <include name="preTestMethod"/>
+          <include name="form_submission_with_invalid_name"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- testCases.TC001_Add_Items_To_Cart -->
+    </classes>
+  </test> <!-- End to End Automation Framework-2(failed) -->
+</suite> <!-- Failed suite [Andriod Automation Test Suite] -->

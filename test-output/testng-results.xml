@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-05-21T12:37:24 WAT" name="Andriod Automation Test Suite" finished-at="2025-05-21T12:38:41 WAT" duration-ms="77058">
+    <groups>
+    </groups>
+    <test started-at="2025-05-21T12:37:24 WAT" name="End to End Automation Framework" finished-at="2025-05-21T12:38:41 WAT" duration-ms="77058">
+      <class name="testCases.TC001_Add_Items_To_Cart">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TC001_Add_Items_To_Cart@6492fab5]" started-at="2025-05-21T12:37:24 WAT" name="setup" finished-at="2025-05-21T12:38:24 WAT" duration-ms="60427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="preTestMethod()[pri:0, instance:testCases.TC001_Add_Items_To_Cart@6492fab5]" started-at="2025-05-21T12:38:24 WAT" name="preTestMethod" finished-at="2025-05-21T12:38:26 WAT" duration-ms="1636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preTestMethod -->
+        <test-method signature="form_submission_with_invalid_name()[pri:0, instance:testCases.TC001_Add_Items_To_Cart@6492fab5]" started-at="2025-05-21T12:38:26 WAT" name="form_submission_with_invalid_name" finished-at="2025-05-21T12:38:39 WAT" duration-ms="13001" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- form_submission_with_invalid_name -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC001_Add_Items_To_Cart@6492fab5]" started-at="2025-05-21T12:38:39 WAT" name="teardown" finished-at="2025-05-21T12:38:41 WAT" duration-ms="1642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC001_Add_Items_To_Cart -->
+    </test> <!-- End to End Automation Framework -->
+  </suite> <!-- Andriod Automation Test Suite -->
+</testng-results>

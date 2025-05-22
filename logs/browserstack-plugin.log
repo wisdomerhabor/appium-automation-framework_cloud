@@ -1,0 +1,39 @@
+14:13:56.405 [main] INFO  c.b.launchers.LaunchMavenCommand - Executing maven archetype command - browserstack-sdk-archetype-integrate
+14:13:56.430 [main] INFO  c.b.launchers.LaunchMavenCommand - The maven properties for launcher are [archetypeArtifactId=browserstack-sdk-archetype-integrate, BROWSERSTACK_ACCESS_KEY=siirdLpe6YTr7Dqzq1ae, groupId=com.browserstack, BROWSERSTACK_APP=bs://sample.app, BROWSERSTACK_FRAMEWORK=java, version=1.0, PROJECT_NAME=BrowserStack Sample, archetypeVersion=1.5, archetypeGroupId=com.browserstack, artifactId=java-archetype-integrate, BROWSERSTACK_USERNAME=wisdomerhabor_AQ4efh, BUILD_NAME=browserstack build, BROWSERSTACK_SOURCE=java:appium-eclipse:v1.0.10]
+14:15:20.132 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+14:15:20.132 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:15:20.142 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/appium-automation-framework_cloud
+14:15:20.147 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+14:15:20.147 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:15:20.158 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/appium-automation-framework_cloud
+16:06:45.020 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+16:06:45.021 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:06:45.032 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/appium-automation-framework_cloud
+16:06:45.038 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+16:06:45.038 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:06:45.050 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/appium-automation-framework_cloud
+16:10:33.138 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+16:10:33.138 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:10:33.147 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/appium-automation-framework_cloud
+16:10:33.153 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+16:10:33.153 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:10:33.164 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/appium-automation-framework_cloud
+16:50:38.221 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+16:50:38.222 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:50:38.233 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/appium-automation-framework
+16:50:38.239 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+16:50:38.239 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:50:38.250 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/appium-automation-framework
+16:50:57.044 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+16:50:57.045 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:50:57.055 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/appium-automation
+16:50:57.059 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+16:50:57.059 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:50:57.069 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/appium-automation
+16:52:23.389 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+16:52:23.389 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:52:23.400 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/appium-automation
+16:52:23.404 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+16:52:23.404 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+16:52:23.412 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/appium-automation
+17:01:41.154 [Framework stop - Equinox Container: 32ed5a24-bbf7-4156-8e4f-8b1e211753b1] INFO  c.b.BrowserStackPluginActivator - Stopping BrowserStack Plugin...

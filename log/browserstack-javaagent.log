@@ -1,0 +1,316 @@
+16:08:00.779 [main] INFO  c.browserstack.BrowserStackJavaAgent - Selenium version detected - 4.32.0
+16:08:00.780 [main] INFO  c.browserstack.BrowserStackJavaAgent - Appium version detected - 9.4.0
+16:08:00.981 [main] DEBUG c.b.config.BrowserStackConfig - Cli Config passed - {basedir=C\:\\eclipse-workspace\\appium-automation-framework_cloud, localrepository=C\:\\Users\\Wisdom.Erhabho\\.m2\\repository}
+16:08:00.981 [main] INFO  c.browserstack.utils.UtilityMethods - BrowserStack Yml Detected : C:\eclipse-workspace\appium-automation-framework_cloud\browserstack.yml
+16:08:01.042 [main] INFO  c.b.config.BrowserStackConfig - Detected Framework testng
+16:08:01.412 [main] INFO  c.browserstack.BrowserStackJavaAgent - Using app: [-bs://08070508c99a2e6704bd2dbec219b34a50d59bce]
+16:08:01.412 [main] INFO  c.browserstack.BrowserStackJavaAgent - Framework set to testng
+16:08:01.414 [main] INFO  c.browserstack.BrowserStackJavaAgent - SDK run started with id: f44be44a-166f-4169-92e9-2424f0ed59ef
+16:08:01.414 [main] INFO  c.b.config.BrowserStackConfig - INFO
+16:08:01.426 [main] DEBUG com.browserstack.v2.SdkCliUtils - File C:\Users\Wisdom.Erhabho\.browserstack already exist
+16:08:01.427 [main] DEBUG com.browserstack.v2.SdkCliUtils - getExistingCliPath: no binary found
+16:08:01.428 [main] DEBUG com.browserstack.v2.SdkCliUtils - Current CLI Path Found: 
+16:10:12.829 [main] ERROR com.browserstack.v2.SdkCliUtils - Error in making request, httpUrl=https://api.browserstack.com/sdk/v1/update_cli?sdk_language=java&os=Windows%2011&sdk_version=1.32.9&os_arch=amd64&cli_version=0 error=java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:318)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1506)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1421)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at browserstack.shaded.okhttp3.internal.connection.RealConnection.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.RealConnection.connect(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.ExchangeFinder.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.ExchangeFinder.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.ExchangeFinder.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.Transmitter.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.ConnectInterceptor.intercept(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.cache.CacheInterceptor.intercept(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.BridgeInterceptor.intercept(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.RealCall.getResponseWithInterceptorChain(Unknown Source)
+	at browserstack.shaded.okhttp3.RealCall.execute(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.a(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.checkAndUpdateCli(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.setupCliPath(Unknown Source)
+	at com.browserstack.v2.SdkCLI.<clinit>(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.b(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.startBrowserStackAgent(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.premain(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:560)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:572)
+
+16:10:12.830 [main] ERROR com.browserstack.v2.SdkCliUtils - Error in setting up cli path directory, Exception: Unexpected token END OF FILE at position 0.
+	at browserstack.shaded.org.json.simple.parser.JSONParser.parse(Unknown Source)
+	at browserstack.shaded.org.json.simple.parser.JSONParser.parse(Unknown Source)
+	at browserstack.shaded.org.json.simple.parser.JSONParser.parse(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.checkAndUpdateCli(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.setupCliPath(Unknown Source)
+	at com.browserstack.v2.SdkCLI.<clinit>(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.b(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.startBrowserStackAgent(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.premain(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:560)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:572)
+
+16:10:12.840 [main] DEBUG com.browserstack.v2.SdkCLI - startMain: main-process starting
+16:10:12.840 [main] INFO  com.browserstack.v2.SdkCLI - spawning command='null' 'sdk' 'tcp'
+16:10:13.030 [main] INFO  c.browserstack.BrowserStackJavaAgent - Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+16:10:15.505 [main] INFO  com.browserstack.testOps.Listener - Testhub started with id: fozsqdhzur9ykx95v9zobssp4g7elzcebsuiprax
+16:10:15.505 [main] INFO  c.b.config.BrowserStackConfig - INFO
+16:10:15.505 [main] INFO  c.browserstack.BrowserStackJavaAgent - Starting Percy......
+16:10:15.510 [main] ERROR com.browserstack.PercyFactory - Error fetching percy token for project : java.net.UnknownHostException: api.browserstack.com
+	at java.base/java.net.InetAddress$CachedLookup.get(InetAddress.java:988)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1818)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1688)
+	at browserstack.shaded.okhttp3.Dns.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.RouteSelector.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.RouteSelector.b(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.ExchangeFinder.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.ExchangeFinder.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.ExchangeFinder.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.Transmitter.a(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.connection.ConnectInterceptor.intercept(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.cache.CacheInterceptor.intercept(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.BridgeInterceptor.intercept(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.internal.http.RealInterceptorChain.proceed(Unknown Source)
+	at browserstack.shaded.okhttp3.RealCall.getResponseWithInterceptorChain(Unknown Source)
+	at browserstack.shaded.okhttp3.RealCall.execute(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.<init>(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.createInstance(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.b(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.startBrowserStackAgent(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.premain(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:560)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:572)
+
+16:10:15.510 [main] ERROR com.browserstack.PercyFactory - Initialization of percy failed - java.lang.Exception: Could not get percy token
+	at com.browserstack.PercyFactory.<init>(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.createInstance(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.b(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.startBrowserStackAgent(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.premain(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:560)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:572)
+
+16:10:15.510 [main] INFO  c.browserstack.BrowserStackJavaAgent - Starting BrowserStack Local......
+16:10:24.288 [main] ERROR com.browserstack.LocalFactory - Initialization of BrowserStack Local failed com.browserstack.local.LocalException: Could not connect to local.browserstack.com due to Network issues. Please check your internet connection or if you are behind proxy please use our proxy options. For more details https://www.browserstack.com/local-testing#modifiers.
+16:11:14.300 [main] INFO  c.browserstack.BrowserStackJavaAgent - Selenium version detected - 4.32.0
+16:11:14.301 [main] INFO  c.browserstack.BrowserStackJavaAgent - Appium version detected - 9.4.0
+16:11:14.471 [main] DEBUG c.b.config.BrowserStackConfig - Cli Config passed - {basedir=C\:\\eclipse-workspace\\appium-automation-framework_cloud, localrepository=C\:\\Users\\Wisdom.Erhabho\\.m2\\repository}
+16:11:14.471 [main] INFO  c.browserstack.utils.UtilityMethods - BrowserStack Yml Detected : C:\eclipse-workspace\appium-automation-framework_cloud\browserstack.yml
+16:11:14.520 [main] INFO  c.b.config.BrowserStackConfig - Detected Framework testng
+16:11:14.833 [main] INFO  c.browserstack.BrowserStackJavaAgent - Using app: [-bs://08070508c99a2e6704bd2dbec219b34a50d59bce]
+16:11:14.833 [main] INFO  c.browserstack.BrowserStackJavaAgent - Framework set to testng
+16:11:14.835 [main] INFO  c.browserstack.BrowserStackJavaAgent - SDK run started with id: 0b47db1d-e046-452b-9161-580cd283131c
+16:11:14.835 [main] INFO  c.b.config.BrowserStackConfig - INFO
+16:11:14.844 [main] DEBUG com.browserstack.v2.SdkCliUtils - File C:\Users\Wisdom.Erhabho\.browserstack already exist
+16:11:14.845 [main] DEBUG com.browserstack.v2.SdkCliUtils - getExistingCliPath: no binary found
+16:11:14.845 [main] DEBUG com.browserstack.v2.SdkCliUtils - Current CLI Path Found: 
+16:11:15.462 [main] DEBUG com.browserstack.v2.SdkCliUtils - Need to update binary, current binary version: 0
+16:11:15.462 [main] DEBUG com.browserstack.v2.SdkCliUtils - Skipping binary download as BROWSERSTACK_SDK_BINARY_URL is set
+16:11:15.462 [main] DEBUG com.browserstack.v2.SdkCliUtils - Downloading SDK binary from: 
+16:11:15.464 [main] ERROR com.browserstack.v2.SdkCliUtils - Error in setting up cli path directory, Exception: java.lang.IllegalArgumentException: Expected URL scheme 'http' or 'https' but no colon was found
+	at browserstack.shaded.okhttp3.HttpUrl$Builder.a(Unknown Source)
+	at browserstack.shaded.okhttp3.HttpUrl.get(Unknown Source)
+	at browserstack.shaded.okhttp3.Request$Builder.url(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.downloadLatestBinary(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.checkAndUpdateCli(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.setupCliPath(Unknown Source)
+	at com.browserstack.v2.SdkCLI.<clinit>(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.b(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.startBrowserStackAgent(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.premain(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:560)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:572)
+
+16:11:15.472 [main] DEBUG com.browserstack.v2.SdkCLI - startMain: main-process starting
+16:11:15.472 [main] INFO  com.browserstack.v2.SdkCLI - spawning command='null' 'sdk' 'tcp'
+16:11:20.176 [main] INFO  c.browserstack.BrowserStackJavaAgent - Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+16:11:21.216 [main] INFO  com.browserstack.testOps.Listener - Testhub started with id: i92xjn2gc1uzi91eijlqbnj3ca0l3nqdsem6oaad
+16:11:21.216 [main] INFO  c.b.config.BrowserStackConfig - INFO
+16:11:21.216 [main] INFO  c.browserstack.BrowserStackJavaAgent - Starting Percy......
+16:11:21.812 [main] ERROR com.browserstack.PercyFactory - Initialization of percy failed - java.lang.Exception: Could not get percy token
+	at com.browserstack.PercyFactory.<init>(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.createInstance(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.b(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.startBrowserStackAgent(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.premain(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:560)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:572)
+
+16:11:21.813 [main] INFO  c.browserstack.BrowserStackJavaAgent - Starting BrowserStack Local......
+16:11:31.684 [main] ERROR com.browserstack.LocalFactory - Initialization of BrowserStack Local failed com.browserstack.local.LocalException: Could not connect to local.browserstack.com due to Network issues. Please check your internet connection or if you are behind proxy please use our proxy options. For more details https://www.browserstack.com/local-testing#modifiers.
+16:11:47.376 [Thread-0] INFO  c.browserstack.utils.LogReportingAPI - Visit https://observability.browserstack.com/builds/i92xjn2gc1uzi91eijlqbnj3ca0l3nqdsem6oaad to view build report, insights, and many more debugging information all at one place!
+
+16:11:47.376 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+16:11:47.390 [Thread-0] INFO  com.browserstack.v2.SdkCLI - stop: cli is not running.
+16:11:48.448 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - BrowserStack Yml Detected : C:\eclipse-workspace\appium-automation-framework_cloud\browserstack.yml
+16:11:48.448 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - BrowserStack Yml Detected : C:\eclipse-workspace\appium-automation-framework_cloud\browserstack.yml
+16:11:51.644 [Thread-0] INFO  c.browserstack.BrowserStackJavaAgent - SDK run ended for id: 0b47db1d-e046-452b-9161-580cd283131c, testhub id: i92xjn2gc1uzi91eijlqbnj3ca0l3nqdsem6oaad
+16:11:51.644 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+16:16:39.157 [main] INFO  c.browserstack.BrowserStackJavaAgent - Selenium version detected - 4.32.0
+16:16:39.158 [main] INFO  c.browserstack.BrowserStackJavaAgent - Appium version detected - 9.4.0
+16:16:39.331 [main] DEBUG c.b.config.BrowserStackConfig - Cli Config passed - {basedir=C\:\\eclipse-workspace\\appium-automation-framework_cloud, localrepository=C\:\\Users\\Wisdom.Erhabho\\.m2\\repository}
+16:16:39.332 [main] INFO  c.browserstack.utils.UtilityMethods - BrowserStack Yml Detected : C:\eclipse-workspace\appium-automation-framework_cloud\browserstack.yml
+16:16:39.393 [main] INFO  c.b.config.BrowserStackConfig - Detected Framework testng
+16:16:39.957 [main] INFO  c.browserstack.BrowserStackJavaAgent - Using app: [-bs://08070508c99a2e6704bd2dbec219b34a50d59bce]
+16:16:39.957 [main] INFO  c.browserstack.BrowserStackJavaAgent - Framework set to testng
+16:16:39.960 [main] INFO  c.browserstack.BrowserStackJavaAgent - SDK run started with id: 65303963-390c-4e08-af64-880792c13f70
+16:16:39.961 [main] INFO  c.b.config.BrowserStackConfig - INFO
+16:16:39.979 [main] DEBUG com.browserstack.v2.SdkCliUtils - File C:\Users\Wisdom.Erhabho\.browserstack already exist
+16:16:39.980 [main] DEBUG com.browserstack.v2.SdkCliUtils - getExistingCliPath: no binary found
+16:16:39.981 [main] DEBUG com.browserstack.v2.SdkCliUtils - Current CLI Path Found: 
+16:16:40.938 [main] DEBUG com.browserstack.v2.SdkCliUtils - Need to update binary, current binary version: 0
+16:16:40.939 [main] DEBUG com.browserstack.v2.SdkCliUtils - Skipping binary download as BROWSERSTACK_SDK_BINARY_URL is set
+16:16:40.939 [main] DEBUG com.browserstack.v2.SdkCliUtils - Downloading SDK binary from: 
+16:16:40.941 [main] ERROR com.browserstack.v2.SdkCliUtils - Error in setting up cli path directory, Exception: java.lang.IllegalArgumentException: Expected URL scheme 'http' or 'https' but no colon was found
+	at browserstack.shaded.okhttp3.HttpUrl$Builder.a(Unknown Source)
+	at browserstack.shaded.okhttp3.HttpUrl.get(Unknown Source)
+	at browserstack.shaded.okhttp3.Request$Builder.url(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.downloadLatestBinary(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.checkAndUpdateCli(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.setupCliPath(Unknown Source)
+	at com.browserstack.v2.SdkCLI.<clinit>(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.b(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.startBrowserStackAgent(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.premain(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:560)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:572)
+
+16:16:41.007 [main] DEBUG com.browserstack.v2.SdkCLI - startMain: main-process starting
+16:16:41.007 [main] INFO  com.browserstack.v2.SdkCLI - spawning command='null' 'sdk' 'tcp'
+16:16:45.762 [main] INFO  c.browserstack.BrowserStackJavaAgent - Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+16:16:46.668 [main] INFO  com.browserstack.testOps.Listener - Testhub started with id: ja1wbzlftoi9glfevobji13cjxzfs3qwwzaytbuj
+16:16:46.671 [main] INFO  c.b.config.BrowserStackConfig - INFO
+16:16:46.675 [main] INFO  c.browserstack.BrowserStackJavaAgent - Starting Percy......
+16:16:47.273 [main] ERROR com.browserstack.PercyFactory - Initialization of percy failed - java.lang.Exception: Could not get percy token
+	at com.browserstack.PercyFactory.<init>(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.createInstance(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.b(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.startBrowserStackAgent(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.premain(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:560)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:572)
+
+16:16:47.273 [main] INFO  c.browserstack.BrowserStackJavaAgent - Starting BrowserStack Local......
+16:16:55.110 [main] INFO  com.browserstack.LocalFactory - BrowserStack Local Started Successfully.
+16:18:50.406 [Thread-0] INFO  c.browserstack.utils.LogReportingAPI - Visit https://observability.browserstack.com/builds/ja1wbzlftoi9glfevobji13cjxzfs3qwwzaytbuj to view build report, insights, and many more debugging information all at one place!
+
+16:18:50.406 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+16:18:50.420 [Thread-0] INFO  com.browserstack.v2.SdkCLI - stop: cli is not running.
+16:18:53.781 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - BrowserStack Yml Detected : C:\eclipse-workspace\appium-automation-framework_cloud\browserstack.yml
+16:18:53.781 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - BrowserStack Yml Detected : C:\eclipse-workspace\appium-automation-framework_cloud\browserstack.yml
+16:18:56.118 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - View build on BrowserStack dashboard: https://app-automate.browserstack.com/dashboard/v2/builds/b4e1114744fbedf50d3dd7c305bc18ac8d054630
+16:18:56.118 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+16:18:56.177 [Thread-0] INFO  c.browserstack.BrowserStackJavaAgent - SDK run ended for id: 65303963-390c-4e08-af64-880792c13f70, testhub id: ja1wbzlftoi9glfevobji13cjxzfs3qwwzaytbuj
+16:18:56.177 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+16:22:55.293 [main] INFO  c.browserstack.BrowserStackJavaAgent - Selenium version detected - 4.32.0
+16:22:55.293 [main] INFO  c.browserstack.BrowserStackJavaAgent - Appium version detected - 9.4.0
+16:22:55.454 [main] DEBUG c.b.config.BrowserStackConfig - Cli Config passed - {basedir=C\:\\eclipse-workspace\\appium-automation-framework_cloud, localrepository=C\:\\Users\\Wisdom.Erhabho\\.m2\\repository}
+16:22:55.454 [main] INFO  c.browserstack.utils.UtilityMethods - BrowserStack Yml Detected : C:\eclipse-workspace\appium-automation-framework_cloud\browserstack.yml
+16:22:55.506 [main] INFO  c.b.config.BrowserStackConfig - Detected Framework testng
+16:22:55.512 [main] INFO  c.b.config.BrowserStackConfig - Setting value of browserstackAutomation as specified in your environment to false
+16:22:55.820 [main] INFO  c.browserstack.BrowserStackJavaAgent - SDK run started with id: b736828d-f43c-4ed8-a04a-e2c212d27ae5
+16:22:55.820 [main] INFO  c.b.config.BrowserStackConfig - INFO
+16:22:55.829 [main] DEBUG com.browserstack.v2.SdkCliUtils - File C:\Users\Wisdom.Erhabho\.browserstack already exist
+16:22:55.830 [main] DEBUG com.browserstack.v2.SdkCliUtils - getExistingCliPath: no binary found
+16:22:55.830 [main] DEBUG com.browserstack.v2.SdkCliUtils - Current CLI Path Found: 
+16:22:56.908 [main] DEBUG com.browserstack.v2.SdkCliUtils - Need to update binary, current binary version: 0
+16:22:56.909 [main] DEBUG com.browserstack.v2.SdkCliUtils - Skipping binary download as BROWSERSTACK_SDK_BINARY_URL is set
+16:22:56.909 [main] DEBUG com.browserstack.v2.SdkCliUtils - Downloading SDK binary from: 
+16:22:56.910 [main] ERROR com.browserstack.v2.SdkCliUtils - Error in setting up cli path directory, Exception: java.lang.IllegalArgumentException: Expected URL scheme 'http' or 'https' but no colon was found
+	at browserstack.shaded.okhttp3.HttpUrl$Builder.a(Unknown Source)
+	at browserstack.shaded.okhttp3.HttpUrl.get(Unknown Source)
+	at browserstack.shaded.okhttp3.Request$Builder.url(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.downloadLatestBinary(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.checkAndUpdateCli(Unknown Source)
+	at com.browserstack.v2.SdkCliUtils.setupCliPath(Unknown Source)
+	at com.browserstack.v2.SdkCLI.<clinit>(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.b(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.startBrowserStackAgent(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.premain(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:560)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:572)
+
+16:22:56.960 [main] DEBUG com.browserstack.v2.SdkCLI - startMain: main-process starting
+16:22:56.961 [main] INFO  com.browserstack.v2.SdkCLI - spawning command='null' 'sdk' 'tcp'
+16:22:57.507 [main] INFO  c.browserstack.BrowserStackJavaAgent - Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+16:22:58.512 [main] INFO  com.browserstack.testOps.Listener - Testhub started with id: 5eji0pn6t8oklodhl7p5djwithp9yvfy1tx5w9ck
+16:22:58.512 [main] INFO  c.b.config.BrowserStackConfig - INFO
+16:22:58.560 [main] INFO  c.browserstack.BrowserStackJavaAgent - Starting Percy......
+16:22:59.125 [main] ERROR com.browserstack.PercyFactory - Initialization of percy failed - java.lang.Exception: Could not get percy token
+	at com.browserstack.PercyFactory.<init>(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.a(Unknown Source)
+	at com.browserstack.PercyFactory.createInstance(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.b(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.a(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.startBrowserStackAgent(Unknown Source)
+	at com.browserstack.BrowserStackJavaAgent.premain(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:560)
+	at java.instrument/sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:572)
+
+16:23:29.404 [Thread-0] INFO  c.browserstack.utils.LogReportingAPI - Visit https://observability.browserstack.com/builds/5eji0pn6t8oklodhl7p5djwithp9yvfy1tx5w9ck to view build report, insights, and many more debugging information all at one place!
+
+16:23:29.404 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+16:23:29.411 [Thread-0] INFO  com.browserstack.v2.SdkCLI - stop: cli is not running.
+16:23:29.891 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - BrowserStack Yml Detected : C:\eclipse-workspace\appium-automation-framework_cloud\browserstack.yml
+16:23:29.893 [Thread-0] INFO  c.browserstack.utils.UtilityMethods - BrowserStack Yml Detected : C:\eclipse-workspace\appium-automation-framework_cloud\browserstack.yml
